@@ -7,9 +7,10 @@ namespace chess
             InitializeComponent();
         }
 
+       // public board brd = new board();
         private void Form1_Load(object sender, EventArgs e)
         {
-
+           // brd.find(55);
         }
     }
 }
